@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
+import ShoppingCartIcon from "./ShoppingCartIcon";
 import SearchBar from "./SearchBar";
-import { Home, ShoppingBasket } from "lucide-react";
+import { Home } from "lucide-react";
 import { Bell } from "lucide-react";
 const Navbar = () => {
   return (
-    <nav className="w-full flex item-center justify-between border-b border-gray-200 pb-4">
+    <nav className="w-full flex item-center justify-between border-b border-gray-200 pb-4 ">
       {/*left*/}
       <Link href="/" className="flex items-center">
         <Image
@@ -27,7 +28,7 @@ const Navbar = () => {
           <Home className="w-4 h-4 text-gray-600"/>
         </Link>
         <Bell className="w-4 h-4 text-gray-600"/>
-        <ShoppingBasket className="w-4 h-4 text-gray-600"/>
+        <ShoppingCartIcon />
         <Link href ="/login">Sign  In </Link>
       </div>
     </nav>
